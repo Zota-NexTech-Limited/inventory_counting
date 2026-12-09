@@ -1,7 +1,7 @@
 // Login screen — used when live API mode is on. Authenticates via /auth/login.
 import 'package:flutter/material.dart';
 import '../api/api_client.dart';
-import '../api/app_config.dart';
+import '../config/app_config.dart';
 import '../api/auth_repository.dart';
 import '../theme/tokens.dart';
 import '../widgets/primitives.dart';

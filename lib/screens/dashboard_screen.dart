@@ -1,6 +1,6 @@
 // Screen 01 · Dashboard
 import 'package:flutter/material.dart';
-import '../api/app_config.dart';
+import '../config/app_config.dart';
 import '../models/data.dart';
 import '../api/inventory_repository.dart';
 import '../theme/tokens.dart';

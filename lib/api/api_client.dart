@@ -7,7 +7,7 @@
 import 'dart:async';
 import 'dart:convert';
 import 'package:http/http.dart' as http;
-import 'app_config.dart';
+import '../config/app_config.dart';
 import 'token_store.dart';
 
 class ApiException implements Exception {
@@ -32,7 +32,7 @@ class ApiClient {
   Future<bool>? _refreshing;
 
   Uri _uri(String path, [Map<String, dynamic>? query]) {
-    final base = AppConfig.apiBaseUrl;
+    final base = AppConfig.baseUrl;
     final p = path.startsWith('/') ? path : '/$path';
     final qp = query?.map((k, v) => MapEntry(k, '$v'));
     return Uri.parse('$base$p').replace(queryParameters: (qp != null && qp.isNotEmpty) ? qp : null);
